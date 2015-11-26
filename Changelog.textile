@@ -2,6 +2,6 @@ Version 0.8
 * Fixed bugs with start position;
 * Fixed bugs with little shift when orientationMode="both" enabled.
 
-Version 0.8.1
+Version 0.8.2
 * Fixed crash when try to using blocks logic
 * Added LayoutPositionListener which return value of shifted view by x and y.
