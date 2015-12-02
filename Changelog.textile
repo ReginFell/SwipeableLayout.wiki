@@ -8,3 +8,7 @@ Version 0.9
 
 Version 0.9.1 - 0.9.3
 * Minor bugfix
+
+Version 1.0
+* Fixed bug, which multiple time trigered SwipeListener 
+* Added attr scrollAndClickable that prevent SwipeableLayout from swiped on clickable item.
